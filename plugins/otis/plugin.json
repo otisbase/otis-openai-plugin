@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "otis",
+  "version": "1.3.0",
+  "description": "Client billing records for consultants and small agencies: clients, billable work, timers, expenses, invoices and payments, kept by Otis and used from your chat.",
+  "author": {
+    "name": "Otisbase",
+    "url": "https://otisbase.com"
+  },
+  "homepage": "https://otisbase.com/skills",
+  "repository": "https://github.com/otisbase/otis-openai-plugin",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Otis",
+        "shortDescription": "Client billing in your chat",
+        "longDescription": "Otis keeps the billing records of a consultant or small agency: clients, billable hours and timers, expenses, invoices and payments. Your assistant is the interface. Tell it what you worked on, what you spent or who paid, and Otis stores it as structured records.\n\nWhen you are ready to bill, the assistant drafts the invoice from unbilled work. Otis numbers it, calculates totals and tax, and checks it against the business's tax profile before it can be issued. An invoice is issued only after you approve its exact total, and an issued invoice is never rewritten. Payments are recorded against invoices, so the assistant can tell you what is unpaid and what is ready to invoice.\n\nOtis also keeps projects with budgets, estimates, recurring invoice drafts, credit notes and client credit, and reports on revenue, expenses, time and profit. Clients, work and expenses can be imported from another tool after a preview.\n\nOtis records billing facts. It does not send invoices, move money or connect to bank accounts. It runs no AI model of its own: every answer comes from your records and the rules on the server. Sign in with your email; records can be exported in full at any time.",
+        "developerName": "Boon IT SRL",
+        "category": "Finance",
+        "capabilities": [
+          "Record billable hours, fixed fees and AI usage per client",
+          "Time work with a timer and record it at an hourly rate",
+          "Record expenses and bill them back to clients",
+          "Draft, check and issue invoices after you approve the exact total",
+          "Record payments and see what is unpaid or ready to invoice",
+          "Track projects against a budget in hours or money",
+          "Prepare estimates and recurring invoice drafts",
+          "Correct issued invoices with credit notes, and keep client credit",
+          "Report on revenue, expenses, time and profit",
+          "Import clients, work and expenses after a preview, and export all business records"
+        ],
+        "defaultPrompt": [
+          "Which invoices are still unpaid, and how much is due on each?",
+          "What can I invoice Fernhill Coffee for?",
+          "Record 2 hours of permit review for Harbor & Pine at $130 an hour."
+        ],
+        "websiteURL": "https://otisbase.com",
+        "supportURL": "https://otisbase.com/about",
+        "privacyPolicyURL": "https://otisbase.com/privacy",
+        "termsOfServiceURL": "https://otisbase.com/terms",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo-dark.png",
+        "brandColor": "#171717",
+        "brandColorDark": "#F5F5F5"
+      }
+    }
+  }
+}

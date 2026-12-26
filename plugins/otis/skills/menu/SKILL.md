@@ -20,6 +20,7 @@ If Otis is not connected, label this as a navigation preview, show the choices b
 7. Business settings — workflow: business-settings
 8. Tax settings — workflow: tax-settings
 9. Export — workflow: export
+10. Bill unbilled work — workflow: bill-unbilled-work
 
 After the user selects a task, use its matching workflow skill or the mapped steps returned by otis_menu. Discover the business and current permissions before accessing records. The public demo is fictional and read-only; these packaged workflow skills target the private connection.
 

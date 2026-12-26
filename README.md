@@ -1,8 +1,8 @@
 # Otis for ChatGPT and Codex
 
-Free business records through your AI: clients, work, expenses, invoices, payments, timers, business settings, tax settings and export.
+Invoicing app for freelancers, contractors and small agencies: create invoices and quotes, log hours and expenses, get paid on time, see unpaid and unbilled work.
 
-[Otisbase](https://otisbase.com) is a free MCP server for client billing, built for consultants and small agencies. There is no app or dashboard: your AI assistant is the interface. You tell it what happened, it records the work, expenses and payments in Otis, and Otis issues the invoices you approve. Otis stores the records and enforces the rules, such as invoice numbering, totals and exact-total approval. Issued invoices cannot be rewritten.
+[Otisbase](https://otisbase.com) is an MCP server, so there is no dashboard: your AI assistant is the interface. You tell it what happened, it records the work, expenses and payments in Otis, and Otis issues the invoices you approve. Otis stores the records and enforces the rules, such as invoice numbering, totals and exact-total approval. Issued invoices cannot be rewritten.
 
 This is the Otis plugin for ChatGPT and Codex. It bundles the remote Otis MCP connection with a menu skill and nine workflow skills, so the assistant knows how to run each job step by step. It runs no local backend, model inference, hooks or shell scripts; records stay in the Otis service, stored in the EU on Cloudflare.
 
